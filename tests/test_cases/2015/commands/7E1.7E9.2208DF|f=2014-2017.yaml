@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Jeep-Patriot.
+command_id: 7E1.7E9.2208DF|f=2014-2017
+test_cases:
+- expected_values:
+    PATRIOT_TFT_6SPD: -8
+  response: '7E9046208DF20'
+- expected_values:
+    PATRIOT_TFT_6SPD: 88
+  response: '7E9046208DF80'
