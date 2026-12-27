@@ -442,9 +442,9 @@
   "signals": [
     {"id": "PATRIOT_TQ_CONV_LOCK", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Torque converter lock status"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "08DF"}, "freq": 15, "filter": { "from": 2014, "to": 2017 },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "08DF"}, "freq": 5, "filter": { "from": 2014, "to": 2017 },
   "signals": [
-    {"id": "PATRIOT_TFT_6SPD", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, six-speed automatic"}
+    {"id": "PATRIOT_ATF_T_08DF", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]}
 ]
 }
