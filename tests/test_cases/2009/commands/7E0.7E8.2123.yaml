@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2123
+test_cases:
+- expected_values:
+    PATRIOT_AAT_7E0: 0.04688
+    PATRIOT_BAT_T: 579.17188
+  response: |-
+    7E8100C61230003779E
+    7E8210D8D90CB8AB000

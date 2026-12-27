@@ -9,7 +9,7 @@
   "signals": [
     {"id": "PATRIOT_ATF_T_V_2", "path": "Transmission", "fmt": { "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature v.2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "23"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "23"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_AAT_7E0", "path": "Engine",  "fmt": {           "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Ambient air temperature"},
     {"id": "PATRIOT_BAT_T",   "path": "Battery", "fmt": {"bix": 48, "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Battery temperature"}
@@ -23,7 +23,7 @@
     {"id": "PATRIOT_TRANS_SUMP_T_VAR_1",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 1"},
     {"id": "PATRIOT_TRANS_TQ_CONV_T_VAR_1", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "48"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "48"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_EXH_GAS_T_1_7E0", "path": "Engine", "fmt": {"bix": 112, "len": 16, "max": 32767, "div": 2, "unit": "fahrenheit" }, "name": "Exhaust gas temperature 1"},
     {"id": "PATRIOT_EXH_GAS_T_2_7E0", "path": "Engine", "fmt": {"bix": 288, "len": 16, "max": 32767, "div": 2, "unit": "fahrenheit" }, "name": "Exhaust gas temperature 2"},
@@ -53,17 +53,17 @@
     {"id": "PATRIOT_FUEL_P_SENS_1000_S", "path": "Fuel",    "fmt": {           "len": 16, "max": 118,            "div": 552,            "unit": "psi"        }, "name": "Fuel pressure sensor, 1000's psi"},
     {"id": "PATRIOT_CHG_AIR_COOLER_T",   "path": "Battery", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Charge air cooler outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "CA"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "CA"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_OUTPUT_SHFT_SPD",       "path": "Movement",     "fmt": {"bix": 64, "len": 16, "max": 8191,           "div": 8,              "unit": "rpm"        }, "name": "Output shaft speed"},
     {"id": "PATRIOT_TRANS_SUMP_T_VAR_2",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 2"},
     {"id": "PATRIOT_TRANS_TQ_CONV_T_VAR_2", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "D2"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D2"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_EOT_21D2", "path": "Engine", "fmt": {"bix": 56, "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "D6"}, "freq": 30,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D6"}, "freq": 30, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_DPF_DELTA_P",      "path": "Engine", "fmt": {            "len": 8,  "max": 37.2299, "mul": 73,  "div": 500,            "unit": "psi"        }, "name": "Diesel particulate filter delta pressure"},
     {"id": "PATRIOT_TIME_SINCE_REGEN", "path": "Engine", "fmt": {"bix": 32,  "len": 16, "max": 1638,                "div": 40,             "unit": "seconds"    }, "name": "Time since regen started"},
@@ -72,23 +72,23 @@
     {"id": "PATRIOT_EXH_GAS_T_3",      "path": "Engine", "fmt": {"bix": 208, "len": 16, "max": 7404,    "mul": 9,   "div": 80,  "add": 32, "unit": "fahrenheit" }, "name": "Exhaust gas temperature 3"},
     {"id": "PATRIOT_EXH_GAS_T_4",      "path": "Engine", "fmt": {"bix": 256, "len": 16, "max": 7404,    "mul": 9,   "div": 80,  "add": 32, "unit": "fahrenheit" }, "name": "Exhaust gas temperature 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "D7"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D7"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_EGR_AIRFLOW_CTRL_VLV", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 511, "mul": 39, "div": 5000, "unit": "percent" }, "name": "Exhaust gas recirculation airflow control valve position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "D8"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D8"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_ESTIMATED_NO",         "path": "Fuel",   "fmt": {           "len": 16, "max": 18.08, "div": 3624, "unit": "unknown" }, "name": "Estimated NO accumulation via fuel consumption"},
     {"id": "PATRIOT_DPF_REGEN_ACTIVE_7E0", "path": "Engine", "fmt": {"bix": 79, "len": 1,  "max": 1,                  "unit": "offon"   }, "name": "Diesel particulate filter regen active"},
     {"id": "PATRIOT_REGEN_ENABLE_ON_OFF",  "path": "Engine", "fmt": {"bix": 95, "len": 1,  "max": 1,                  "unit": "offon"   }, "name": "Regen enable, on/off – alternative"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "D9"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D9"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_EGR_VLV_CMD_POSTIION", "path": "Engine", "fmt": {            "len": 16, "max": 543,             "div": 128, "add": 32, "unit": "percent"          }, "name": "Exhaust gas recirculation valve, commanded position"},
     {"id": "PATRIOT_EGR_ORIFICE_T",        "path": "Engine", "fmt": {"bix": 40,  "len": 16, "max": 29522, "mul": 9, "div": 20,  "add": 32, "unit": "fahrenheit"       }, "name": "Exhaust gas recirculation orifice temperature"},
     {"id": "PATRIOT_EGR_FLOW",             "path": "Engine", "fmt": {"bix": 120, "len": 16, "max": 511,             "div": 128,            "unit": "kilogramsPerHour" }, "name": "Exhaust gas recirculation flow"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "DA"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "DA"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "PATRIOT_VGT_VIRTUAL_CHG_FLOW", "path": "Battery",  "fmt": {            "len": 16, "max": 264,    "mul": 0.0035436904,            "add": 32, "unit": "kilogramsPerHour" }, "name": "Variable geometry turbo virtual charge flow"},
     {"id": "PATRIOT_TURBO_SPD",            "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 511992, "mul": 125,          "div": 16,            "unit": "rpm"              }, "name": "Turbo speed"},
